@@ -69,3 +69,10 @@ Prepared with AI assistance (Muse (Meta) Spark 1.3) under the
 direction of David Balsa, who authorised the work and did not
 personally check the mathematics. No peer review.
 Publication consent: yes.
+
+## Reviewer note (Erdős Problem a Day review, 2026-12-27, submission 17ilam: VERIFIED)
+
+The reviewer's enumeration reproduces all three census rows and the
+56-vertex graph checks. As stated above and noted by the reviewer, it
+improves no bound; it records that this bicirculant class falls short
+at 40 and 44 vertices. Still finite/partial, no prize.
