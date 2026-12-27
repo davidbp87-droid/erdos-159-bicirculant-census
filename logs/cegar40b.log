@@ -1,0 +1,11 @@
+clauses ready
+iter=0 edges=0 indep=4000 t=0
+iter=20 edges=20 indep=4000 t=11
+iter=40 edges=97 indep=4000 t=29
+iter=60 edges=91 indep=4000 t=43
+iter=80 edges=95 indep=4000 t=57
+iter=100 edges=94 indep=4000 t=80
+iter=120 edges=99 indep=4000 t=101
+iter=140 edges=98 indep=4000 t=121
+iter=160 edges=93 indep=4000 t=162
+iter=180 edges=96 indep=4000 t=211
